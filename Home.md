@@ -13,3 +13,6 @@ Welcome to the agile wiki!
 
 # 待办列表
 [[产品待办列表]]
+
+# 敏捷历史
+[[敏捷简史]]
