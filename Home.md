@@ -16,3 +16,6 @@ Welcome to the agile wiki!
 
 # 敏捷历史
 [[敏捷简史]]
+
+# 规模化敏捷   
+[[规模化敏捷框架SAFe]]
