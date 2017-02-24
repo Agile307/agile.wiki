@@ -19,3 +19,6 @@ Welcome to the agile wiki!
 
 # 规模化敏捷   
 [[规模化敏捷框架SAFe]]
+
+# [[敏捷架构]]
+
