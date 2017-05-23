@@ -39,11 +39,16 @@
 |制品管理|Artifact Management|编译后制品的管理，一般相同源代码的编译后制品尽量只生成一次|
 |完成的定义|Definition of Done| 与退出条件、成功标准类同|
 |信息技术服务管理 |ITSM (Information Technology Service Management)||
-|质量检查|JKK Ji-Kotei-Kanketsu|来自日文，有逐级逐段严格检查的意思，确保质量，JKK的概念是一种完美状态：在你所处在的工作流程中不要做低质量的工作，不接受流程早期就出现错误的输出，不把糟糕的情形输出到下一个流程。|
+|自工程完结|JKK Ji-Kotei-Kanketsu|来自日文，有逐级逐段严格检查的意思，确保质量，JKK的概念是一种完美状态：在你所处在的工作流程中不要做低质量的工作，不接受流程早期就出现错误的输出，不把糟糕的情形输出到下一个流程。|
 |服务级别协议|Service Level Agreement-SLA||
 |单件流|One-piece-flow|一种为了实现适时适量生产，致力于生产同步化的最小批量生产方式，如再加上看板的运用，就彻底地实行了JIT了。来自生产企业的定义：指的是通过合理的制订标准生产流程并安排好每个工序的人员量、设备量，使每个工序耗时趋于一致，以达到缩短生产周期、提高产品质量、减少转运消耗的一种高效管理模式|
 |在制品|Work-in-Progress WIP|包括正在加工的产品和准备进一步加工的半成品|
 |持续改善|KAIZEN|持续的寻找改进机会来改善，源自于日本企业的质量管理实践|
 |实践者|practitioner|有实际操作经验的人员|
+|共同目标|shared purpose||
+|期望结果|desired outcomes||
+|带走关键点|key take way|关键带走|
+|确认|validation|尽量使用确认译法|
+|验证|verification|尽量使用验证译法|
 
  
