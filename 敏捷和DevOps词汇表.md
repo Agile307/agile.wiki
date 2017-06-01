@@ -45,10 +45,13 @@
 |在制品|Work-in-Progress WIP|包括正在加工的产品和准备进一步加工的半成品|
 |持续改善|KAIZEN|持续的寻找改进机会来改善，源自于日本企业的质量管理实践|
 |实践者|practitioner|有实际操作经验的人员|
-|共同目标|shared purpose||
+|共同目标|shared purpose|另外英文common purpose|
 |期望结果|desired outcomes||
 |带走关键点|key take way|关键带走|
 |确认|validation|尽量使用确认译法|
 |验证|verification|尽量使用验证译法|
-
+|演进式变化|evolutionary change||
+|面向服务的程序|service-oriented agenda||
+|团队动力机制|Team dynamics||
+|风险特征|risk profiles||
  
